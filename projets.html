@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leonardo Rezende Godinho - Projets</title>
+  <meta name="description" content="Projets et réalisations de Leonardo Rezende Godinho.">
+  <meta name="author" content="Leonardo Rezende Godinho">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Accueil de Leonardo Rezende Godinho">LRG<span>.</span></a>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a class="active" href="projets.html" aria-current="page">Projets</a></li>
+        <li><a href="cv.html">Compétences</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-heading section-shell">
+      <p class="eyebrow">Réalisations</p>
+      <h1>Mes projets</h1>
+      <p class="lead">Voici quelques projets que j'ai fais:</p>
+    </section>
+    <section class="section-shell project-list" aria-label="Liste des projets">
+      <article class="project-card">
+        <div class="image-placeholder project-image" role="img"
+          aria-label="Emplacement réservé pour l'image du premier projet"><span><img src="icon.ico" alt="BACKROOMSLogo"></span>
+        </div>
+        <div class="project-content">
+          <p class="project-number">Projet 01</p>
+          <h2>BACKROOMS LEVEL 0</h2>
+          <p>BACKROOMS LEVEL 0 est un jeu vidéo inspiré du phénomène d'internet, les BACKROOMS. Il fût réalisé par
+            moi-même sur Godot. C'est un jeu vidéo de type horrerur, donc pour ceux qui aiment les situations qui font
+            peut je recommande.</p>
+          <h3>Ce que j'ai appris</h3>
+          <p>Le projet a été fais avec Claude mais toute les instructions donnée par moi-même. Il a été réalisé sur
+            Godot, une plateforme permetant de créer des jeux en 3D. Ce projet m'a appris a bien appris à manipuler un
+            IA.</p><a class="text-link" href="https://lllexio12345-arch.github.io/BACKROOMS/">BACKROOMS Download</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="image-placeholder project-image" role="img"
+          aria-label="Emplacement réservé pour l'image du deuxième projet"><span><img src="potato.jpg" alt="Patates"></span>
+        </div>
+        <div class="project-content">
+          <p class="project-number">Projet 02</p>
+          <h2>Potato</h2>
+          <p>POTATO est un jeu réalisé avec OPENCODE, comme son nom l'indique l'indique, c'est un jeu qui a été fais sur le thème des patates.</p>
+          <h3>Ce que j'ai appris</h3>
+          <p>J'ai appris à manipuler OPENCODE, comment faire une bonne utilité pour un jeu.</p><a
+            class="text-link" href="https://lllexio12345-arch.github.io/potato/">play POTATO</a>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Leonardo Rezende Godinho</p><a href="contact.html">Contact</a>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leonardo Rezende Godinho - Accueil</title>
+  <meta name="description" content="Portfolio de Leonardo Rezende Godinho : projets, compétences et parcours.">
+  <meta name="author" content="Leonardo Rezende Godinho">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Accueil de Leonardo Rezende Godinho">LRG<span>.</span></a>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a class="active" href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="cv.html">Compétences</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Portfolio personnel</p>
+        <h1>Leonardo Rezende Godinho</h1>
+        <p class="lead">Je suis un élève de première année au CFPT qui aime coder surtout en HTML/CSS, mais aussi je
+          peux coder en C# et SQL, ma formation n'est pas encore finie mais elle dure 4 ans.</p>
+        <div class="button-row">
+          <a class="button" href="projets.html">Découvrir mes projets</a>
+          <a class="button button-secondary" href="contact.html">Me contacter</a>
+        </div>
+      </div>
+      <div class="image-placeholder portrait-placeholder" role="img"
+        aria-label="Emplacement réservé pour une photo ou une illustration de Leonardo Rezende Godinho">
+        <span><img src="leonardo.png" alt="leonardo"></span>
+      </div>
+    </section>
+
+    <section class="section-shell intro-grid" aria-labelledby="presentation-title">
+      <div>
+        <p class="eyebrow">À propos</p>
+        <h2 id="presentation-title">Une présentation en quelques lignes</h2>
+      </div>
+      <p>Au Cycle d'orientation, j'ai commencé à beaucoup m'interesser à l'informatique, j'ai donc acheter un ordinateur
+        personnel pour jouer aux jeux vidéos. Puis j'ai appris de l'existance du CFPT en 11ème et cela m'interessa à
+        savoir coder. Donc je me suis inscrit et fût accépté. J'aime aussi beaucoup cuisiner, voyager et passer du temps avec des amis et la famille.</p>
+    </section>
+
+    <section class="section-shell" aria-labelledby="highlights-title">
+      <p class="eyebrow">En bref</p>
+      <h2 id="highlights-title">Ce que vous trouverez ici</h2>
+      <div class="card-grid">
+        <article class="info-card">
+          <h3>Mes projets</h3>
+          <p>Des réalisations à découvrir, avec leurs objectifs et les apprentissages associés.</p>
+          <a class="text-link" href="projets.html">Voir les projets</a>
+        </article>
+        <article class="info-card">
+          <h3>Mes compétences</h3>
+          <p>Les langages, outils, formations et langues que je souhaite présenter.</p>
+          <a class="text-link" href="cv.html">Voir les compétences</a>
+        </article>
+        <article class="info-card">
+          <h3>Me contacter</h3>
+          <p>Un moyen professionnel de prendre contact ou de consulter un profil en ligne.</p>
+          <a class="text-link" href="contact.html">Aller à la page contact</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Leonardo Rezende Godinho</p>
+    <a href="contact.html">Contact</a>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

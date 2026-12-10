@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leonardo Rezende Godinho - Compétences</title>
+  <meta name="description" content="Compétences, formation et outils de Leonardo Rezende Godinho.">
+  <meta name="author" content="Leonardo Rezende Godinho">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header"><a class="brand" href="index.html"
+      aria-label="Accueil de Leonardo Rezende Godinho">LRG<span>.</span></a>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a class="active" href="cv.html" aria-current="page">Compétences</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-heading section-shell">
+      <p class="eyebrow">Parcours</p>
+      <h1>Compétences et formation</h1>
+      <p class="lead"></p>
+    </section>
+    <section class="section-shell cv-grid">
+      <section class="info-card" aria-labelledby="skills-title">
+        <h2 id="skills-title">Compétences</h2>
+        <ul class="tag-list">
+          <li>Code en HTML/CSS</li>
+          <li>Code en C#</li>
+          <li>A l'asie avec du matériel informatique</li>
+          <li>Code en SQL</li>
+        </ul>
+      </section>
+      <section class="info-card" aria-labelledby="tools-title">
+        <h2 id="tools-title">Outils et logiciels</h2>
+        <ul class="tag-list">
+          <li>PHP my Admin</li>
+          <li>Visual Stuido Code</li>
+          <li>Visual Studio 2022</li>
+        </ul>
+      </section>
+      <section class="info-card" aria-labelledby="languages-title">
+        <h2 id="languages-title">Langues</h2>
+        <ul class="simple-list">
+          <li>Portugais (Brésil)</li>
+          <li>Francais</li>
+          <li>Anglais</li>
+        </ul>
+      </section>
+      <section class="info-card" aria-labelledby="education-title">
+        <h2 id="education-title">Formation</h2>
+        <p><strong>2015-2026</strong><br>Primaire: Ecole des Crêts, Ecole de Budé, Cycle d'Orientation: Cycle de Budé</p>
+        <p><strong>2026</strong><br>CFPT</p>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Leonardo Rezende Godinho</p><a href="contact.html">Contact</a>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
